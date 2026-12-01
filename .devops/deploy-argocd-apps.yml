@@ -38,6 +38,7 @@ parameters:
   default:
     - p4pa-analytics-data-ingestion
     - p4pa-analytics-data-processing
+    - p4pa-analytics-data-ingestion-enterprise
 
 - name: APPS_EXT
   displayName: Extra ArgoCD Apps. Set to [] to skip deployment.
