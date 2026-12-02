@@ -69,7 +69,7 @@ microservice-chart:
     eventhub-config:
       KAFKA_CONFIG_SECURITY_PROTOCOL: p4pa-payhub-security-protocol
       KAFKA_CONFIG_SASL_MECHANISM: p4pa-payhub-sasl-mechanism
-      KAFKA_TOPIC_DATA_EVENTS: p4pa-payhub-data-events-topic
+      KAFKA_TOPIC_REGISTRIES: p4pa-payhub-registries-topic
 
   envConfig:
     APPLICATIONINSIGHTS_ROLE_NAME: "p4pa-analytics-data-ingestion-enterprise"
@@ -95,7 +95,7 @@ microservice-chart:
     ANALYTICS_DB_PASSWORD: db-analytics-login-password
 
     KAFKA_BINDER_BROKER: p4pa-payhub-kafka-broker
-    KAFKA_DATA_EVENTS_CONSUMER_SASL_JAAS_CONFIG: p4pa-payhub-data-events-evh-consumer-jaas-config
+    KAFKA_REGISTRIES_CONSUMER_SASL_JAAS_CONFIG: p4pa-payhub-registries-evh-consumer-jaas-config
 
   # nodeSelector: {}
 
