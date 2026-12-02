@@ -1,7 +1,7 @@
 microservice-chart:
   image:
     repository: ghcr.io/pagopa/p4pa-analytics-data-processing
-    tag: uat-latest
+    tag: uat-latest@sha256:977533b2a49b3bb2ae41bb097487216b0c73b3a41f61ba269158f235a9d78889
     pullPolicy: Always
 
   ingress:
