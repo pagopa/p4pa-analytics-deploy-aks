@@ -1,7 +1,7 @@
 microservice-chart:
   image:
     repository: ghcr.io/pagopa/p4pa-analytics-data-processing
-    tag: develop-latest
+    tag: develop-latest@sha256:ed483da7182d5d62fddf5502bb6747f097e75bcf3aeeeca23f64fb0068051d33
     pullPolicy: Always
 
   ingress:
